@@ -8,10 +8,10 @@ const identifi = {
   hobbies: ["Coding", "Reading", "Traveling"],
 };
 const skills = [
-  { name: "JavaScript", level: "Advanced" },
-  { name: "Python", level: "Intermediate" },
-  { name: "HTML/CSS", level: "Advanced" },
-  { name: "React", level: "Intermediate" },
+  { name: "JavaScript", level: "Advanced", id: 1 },
+  { name: "Python", level: "Intermediate", id: 2 },
+  { name: "HTML/CSS", level: "Advanced", id: 3 },
+  { name: "React", level: "Intermediate", id: 4 },
 ];
 ---
 
@@ -46,9 +46,9 @@ const skills = [
       {identifi.occupation}. You can reach me at {identifi.email}.
     </span>
     <ul>
-      {skills.map((skill, index) => (
+      {skills.map((skill) => (
         <li>
-          <span>{index-1}</span>{skill.name} - {skill.level}
+          <span>{skill.id}</span>{skill.name} - {skill.level}
         </li>
       ))}
     </ul>
