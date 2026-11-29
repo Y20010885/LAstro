@@ -1,4 +1,5 @@
 ---
+import "../styles/global.css";
 const pageTitle = "About Me";
 const identifi = {
   firstName: "Yurii",
@@ -48,7 +49,8 @@ const skills = [
     <ul>
       {skills.map((skill) => (
         <li>
-          <span>{skill.id}</span>{skill.name} - {skill.level}
+          <span>{skill.id}</span>
+          {skill.name} - {skill.level}
         </li>
       ))}
     </ul>
