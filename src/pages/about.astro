@@ -1,58 +1,52 @@
 ---
-import "../styles/global.css";
 const pageTitle = "About Me";
 const identifi = {
-  firstName: "Yurii",
-  lastName: "Kozlov",
-  occupation: "Software Engineer",
-  email: "yurii.kozlov@example.com",
-  hobbies: ["Coding", "Reading", "Traveling"],
+    firstName: "Yurii",
+    lastName: "Kozlov",
+    occupation: "Software Engineer",
+    email: "yurii.kozlov@example.com",
+    hobbies: ["Coding", "Reading", "Traveling"],
 };
 const skills = [
-  { name: "JavaScript", level: "Advanced", id: 1 },
-  { name: "Python", level: "Intermediate", id: 2 },
-  { name: "HTML/CSS", level: "Advanced", id: 3 },
-  { name: "React", level: "Intermediate", id: 4 },
+    { name: "JavaScript", level: "Advanced", id: 1 },
+    { name: "Python", level: "Intermediate", id: 2 },
+    { name: "HTML/CSS", level: "Advanced", id: 3 },
+    { name: "React", level: "Intermediate", id: 4 },
 ];
 ---
 
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="generator" content={Astro.generator} />
-    <title>{pageTitle}</title>
-  </head>
-  <body>
-    <nav>
-      <a href="/">Back to Home</a>
-      <a href="/blog">Blog</a>
-    </nav>
-    <h1>{pageTitle}</h1>
-    <h2>... and my new Astra</h2>
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>{pageTitle}</title>
+    </head>
+    <body>
+        <nav>
+            <a href="/">Back to Home</a>
+            <a href="/blog">Blog</a>
+        </nav>
+        <h1>{pageTitle}</h1>
+        <h2>... and my new Astra</h2>
 
-    <p>
-      I am working through Astro's introductory tutorial. This is the second
-      page on my website, and it's the first one I built myself!
-    </p>
-
-    <p>
-      This site will update as I complete more of the tutorial, so keep checking
-      back and see how my journey is going!
-    </p>
-    <span>
-      My name is {identifi.firstName} {identifi.lastName}, and I am a
-      {identifi.occupation}. You can reach me at {identifi.email}.
-    </span>
-    <ul>
-      {skills.map((skill) => (
-        <li>
-          <span>{skill.id}</span>
-          {skill.name} - {skill.level}
-        </li>
-      ))}
-    </ul>
-  </body>
+        <p>
+            I am working through Astro's introductory tutorial. This is the
+            second page on my website, and it's the first one I built myself!
+        </p>
+        <span>
+            My name is {identifi.firstName} {identifi.lastName}, and I am a
+            {identifi.occupation}. You can reach me at {identifi.email}.
+        </span>
+        <ul>
+            {skills.map((skill) => (
+                <li>
+                    <span>{skill.id}</span>
+                    {skill.name} - {skill.level}
+                </li>
+            ))}
+        </ul>
+    </body>
 </html>
